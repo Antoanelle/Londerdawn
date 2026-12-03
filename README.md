@@ -15,7 +15,7 @@ A Wonderland themed visual novel where as Elowyn (Alice) you investigate the she
 ## Contributors
 Antoanelle Darko - Programmer, Background Artist\
 Mridhini Udhayakumar - Character Artist, Background Artist\
-Carmen Capote - Background Artist\
+Carmen Capote - Background Artist, Writer\
 Lasya Raju - Writer, Music Sourcer
 
 ## Credits
